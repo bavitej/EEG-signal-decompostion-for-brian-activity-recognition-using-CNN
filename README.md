@@ -1,6 +1,6 @@
 # EEGNet-Spectral Hybrid — PyTorch (BCI Motor Imagery)
 
-This repository provides a complete, self-contained PyTorch pipeline for 4-Class Motor Imagery Brain-Computer Interface (BCI) classification[cite: 1]. The entire workflow—from data loading to interactive evaluation—is housed within a single Jupyter Notebook: `guiEEGNet_Spectral_PyTorch_EOG_Removed_v5.ipynb`.
+This repository provides a complete, self-contained PyTorch pipeline for 4-Class Motor Imagery Brain-Computer Interface (BCI) classification. The entire workflow—from data loading to interactive evaluation—is housed within a single Jupyter Notebook: `guiEEGNet_Spectral_PyTorch_EOG_Removed_v5.ipynb`.
 
 The model is specifically designed for the **BCI Competition IV Dataset 2a** and utilizes a custom Convolutional Neural Network (CNN) that processes Short-Time Fourier Transform (STFT) spectrograms. 
 
