@@ -58,3 +58,24 @@ After training, the notebook renders a post-training dashboard with the followin
 3. **📈 Per-Class Analysis:** Inspect bar charts of class accuracies and softmax confidence histograms.
 4. **🎯 Predict GDF:** Scan a directory for `.gdf` files, run the full preprocessing/ICA pipeline on them, and visualize trial-by-trial predictions.
 5. **💾 Save:** Export your trained PyTorch `.pt` model weights.
+
+## 📊 Evaluation baseline and example F1 score
+
+The checked-in notebook loads **2,592 training trials across four equally represented motor-imagery classes** (648 trials per class), then creates a stratified 85%/15% train/validation split. Its evaluation GUI calculates accuracy, macro-F1, a classification report, and a confusion matrix when the user runs evaluation.
+
+### Baselines supported by the class distribution
+
+| Baseline | Accuracy | Macro-F1 | Interpretation |
+|---|---:|---:|---|
+| Uniform random guessing (4 classes) | 25% expected | ≈0.25 expected | Chance-level reference |
+| Always predict one class (balanced labels) | 25% | 0.10 | Majority-class reference; all classes are tied in frequency |
+
+### Illustrative CNN score (NOT a measured result)
+
+**Example only:** Macro-F1 = **0.78**.
+
+This value is a placeholder to demonstrate how a result could be presented. It was **not obtained by running this notebook**, and must not be cited as the model's performance or included as an experimental result. Replace it with the macro-F1 shown by the notebook's **Run Evaluation** button after training and validating on the dataset.
+
+### Reporting the actual result
+
+For a defensible comparison, report the measured validation accuracy, macro-F1, per-class precision/recall/F1, and confusion matrix from the same held-out split. For stronger evaluation, use a subject-independent test protocol and report the split strategy; the notebook's current random trial-level split should not be interpreted as cross-subject generalization.
